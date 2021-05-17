@@ -132,7 +132,8 @@
 
     Read the temperature of the modulation TEC in °C
 #### modulation_mode(highI=None)
-    Enter Modulation mode, with possibiity to set the modulation high current level in mA (). If high=None, the laser will enter at last saved settings
+    Enter Modulation mode, with possibiity to set the modulation high current level in mA (). 
+    If high=None, the laser will enter at last saved settings
 #### set_modulation_current_high(highI)
 
     Set the modulation high current in mA
@@ -169,7 +170,8 @@
     Get the laser modulation settings as [analog, digital]
 #### modulation_mode(self, power=None)
 
-    Enter modulation mode with the possibility to set modulation power in mW. If power=None, the laser will use last saved settings
+    Enter modulation mode with the possibility to set modulation power in mW. 
+    If power=None, the laser will use last saved settings
 #### on_off_modulation(enable)
 
     Enable On/Off modulation mode by enable=1, turn off by enable=0
