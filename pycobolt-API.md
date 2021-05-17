@@ -9,7 +9,8 @@
 
 ## class CoboltLaser (port=None, serialnumber=None, baudrate=115200)
 
-    Creates a laser object using either COM-port or serial number to connect to laser. Will automatically return proper subclass, if applicable. 
+    Creates a laser object using either COM-port or serial number to connect to laser. 
+    Will automatically return proper subclass, if applicable. 
     If you are uncertain about your laser type, initiate as CoboltLaser.
     
 #### Subclasses
@@ -23,7 +24,8 @@
     
 #### connect()
 
-    Connects the laser on using a specified COM-port (preferred) or serial number. Will throw exception if it cannot connect to specified port
+    Connects the laser on using a specified COM-port (preferred) or serial number. 
+    Will throw exception if it cannot connect to specified port
     or find laser with given serial number
     
 #### constant_current(current=None)
